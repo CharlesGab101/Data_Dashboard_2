@@ -21,6 +21,18 @@ body {
     padding: 1rem;
     width: 100%;
     color: #ffffff;
+    text-align: center;
+}
+
+.title-dashboard {
+    background-color: #d61e1e;
+    padding: 1rem;
+    width: 100%;
+    color: #ffffff;
+}
+
+.title-dashboard h1 {
+    margin: 0;
 }
 
 .title h1 {
@@ -38,7 +50,8 @@ body {
     display: flex;
     gap: 1rem;
     flex-wrap: wrap;
-    margin-bottom: 1rem;
+    margin: 5px;
+    text-align: center;
 }
 
 .card {

@@ -7,7 +7,7 @@ const Details = ({breweries}) => {
     const brewery = breweries?.find(brew => brew.id ===id);
     return (
         <div className="details-page">
-            <div className="title">
+            <div className="title-dashboard">
                 <h1>Brewery Details</h1>
             </div>
             <div className="content">

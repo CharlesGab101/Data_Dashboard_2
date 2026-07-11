@@ -44,20 +44,24 @@ function App() {
 
   return (
     <div className="dashboard-container">
+      <div className="title">
+                <h1>Road Trip to Brewery</h1>
+      </div>
+       <div className="stats-row">
+                  <div className="card"><h3>Total Pitstops</h3><p>{totalStops}</p></div>
+                  <div className="card"><h3>Websites</h3><p>{stopsWithWebsites}</p></div>
+                  <div className="card"><h3>States Explored</h3><p>{uniqueStatesCount}</p></div>
+        </div>
       <Routes>
         <Route
           path="/"
           element={
             <>
-              <div className="title">
-                <h1>Road Trip to Brewery</h1>
+              <div className="title-dashboard">
+                <h1>Dashboard</h1>
               </div>
               <div className="content">
-                <div className="stats-row">
-                  <div className="card"><h3>Total Pitstops</h3><p>{totalStops}</p></div>
-                  <div className="card"><h3>Websites</h3><p>{stopsWithWebsites}</p></div>
-                  <div className="card"><h3>States Explored</h3><p>{uniqueStatesCount}</p></div>
-                </div>
+               
                 <div className="search_controls">
                   <input
                     type="text"

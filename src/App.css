@@ -1,0 +1,174 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* MAIN LAYOUT */
+.dashboard-container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-height: 100vh;
+}
+
+/* TITLE BAR */
+.title {
+    background-color: #d61e1e;
+    padding: 1rem;
+    width: 100%;
+    color: #ffffff;
+}
+
+.title h1 {
+    margin: 0;
+}
+
+/* CONTENT WRAPPER */
+.content {
+    width: auto;
+    padding: 1rem;
+}
+
+/* STATS ROW */
+.stats-row {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-bottom: 1rem;
+}
+
+.card {
+    flex: 1;
+    min-width: 150px;
+    background: #f5f5f5;
+    padding: 1rem;
+    border-radius: 8px;
+}
+
+/* SEARCH AREA */
+.search_controls {
+    background-color: #f2f2f2;
+    padding: 1rem;
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 1rem;
+}
+
+.search_controls input,
+.search_controls select {
+    padding: 8px;
+    margin-right: 10px;
+    margin-bottom: 10px;
+}
+
+
+.list {
+    width: 100%;
+    height: 500px;          /* <- prevents resizing */
+    overflow-y: auto;       /* vertical scroll */
+    overflow-x: auto;       /* horizontal scroll if needed */
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    background: white;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed; /* prevents column resizing */
+}
+
+th, td {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+    word-break: break-word;
+}
+
+/* LINKS */
+a {
+    word-break: break-all;
+}
+
+.tag_details{
+    display: flex;
+    justify-content: center;
+}
+
+.tag_details a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.details-page .back-link {
+    display: inline-block;
+    margin-bottom: 1rem;
+    color: #d61e1e;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.details-page .card {
+    margin-top: 1rem;
+}
+
+.tag_contact {
+    display: flex;
+    justify-content: center;
+}
+
+.tag_url a {
+    display:flex;
+    justify-content: center;
+}
+
+.tag_location span {
+    display: flex;
+    justify-content: center;
+}
+
+.tag_name {
+    display: flex;
+    justify-content: center;
+}
+
+/*Charts*/
+
+.charts {
+    width: 100%;
+    margin-top: 2rem;
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    gap: 100px;
+}
+
+.charts_container {
+    width: 100%;
+    height: 320px;
+    background-color: #222222;
+    padding: 20px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+}
+
+.charts_container h3 {
+    color: white;
+    font-size: 18px;
+    font-weight: 600px;
+    margin-bottom: 16px;
+}
+
+.pie-chart {
+    border: none;
+    margin: 20px;
+}
+
+.pie-chart h3{
+    text-align: center;
+}
